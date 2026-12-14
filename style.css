@@ -429,3 +429,43 @@ footer { border-top: 1px solid var(--line); opacity: .82; }
   h1, h2, .project-body h3, .connect-item .value, .cv-strip .label strong { color: #111; }
   .hero-sub, .project-body p, .connect-item .label, .cv-strip .label { color: #444; }
 }
+/* ============ WARM COLOR PASS ============ */
+:root {
+  --ink: #0D100E;
+  --ink-2: #151A16;
+  --bone: #ECE7DC;
+  --bone-dim: #B9B4A6;
+  --sage: #A8C3A0;
+  --rust: #D97757;
+  --line: #2E3A32;
+}
+body {
+  background:
+    radial-gradient(720px 420px at 88% -80px, rgba(168, 195, 160, .13), transparent 65%),
+    radial-gradient(560px 360px at -120px 520px, rgba(217, 119, 87, .08), transparent 65%),
+    var(--ink);
+}
+.pipeline-bar { background: rgba(13, 16, 14, .88); }
+.stage:hover { background: rgba(168, 195, 160, .10); }
+.stage.done .dot { box-shadow: 0 0 7px rgba(168, 195, 160, .65); }
+.eyebrow {
+  border-color: rgba(168, 195, 160, .38);
+  background: rgba(168, 195, 160, .09);
+}
+h1 .accent { text-decoration-color: rgba(217, 119, 87, .82); }
+.tag { background: rgba(21, 26, 22, .78); }
+.btn-primary { box-shadow: 0 10px 28px rgba(168, 195, 160, .16); }
+.btn-primary:hover { background: #BCD2B4; }
+.sec-tag { background: rgba(21, 26, 22, .68); }
+.sec-tag.flag { border-color: rgba(217, 119, 87, .48); }
+.skill-group, .project, .cert-item, .connect-item, .cv-strip {
+  background: linear-gradient(180deg, rgba(236, 231, 220, .025), rgba(236, 231, 220, 0)), var(--ink-2);
+}
+.project:hover { border-color: rgba(168, 195, 160, .58); background: #182019; }
+.connect-item:hover, .connect-item:focus-visible { border-color: rgba(168, 195, 160, .58); background: #182019; }
+.project-meta .stack span { background: rgba(13, 16, 14, .55); }
+::selection { background: var(--sage); color: var(--ink); }
+@media print {
+  body { background: #fff; color: #111; }
+  .skill-group, .project, .cert-item, .connect-item, .cv-strip { background: #fff; border-color: #ccc; }
+}
