@@ -469,3 +469,91 @@ h1 .accent { text-decoration-color: rgba(217, 119, 87, .82); }
   body { background: #fff; color: #111; }
   .skill-group, .project, .cert-item, .connect-item, .cv-strip { background: #fff; border-color: #ccc; }
 }
+/* ============ LIGHT PAPER FOREST PASS ============ */
+:root {
+  --ink: #E9E7E0;
+  --ink-2: #F4F2EC;
+  --bone: #17211B;
+  --bone-dim: #4E5A52;
+  --sage: #24513C;
+  --rust: #B44A2B;
+  --line: #C9CBC2;
+}
+body {
+  background:
+    radial-gradient(720px 420px at 88% -80px, rgba(36, 81, 60, .10), transparent 65%),
+    radial-gradient(560px 360px at -120px 520px, rgba(180, 74, 43, .07), transparent 65%),
+    var(--ink);
+  color: var(--bone);
+}
+.pipeline-bar {
+  background: rgba(233, 231, 224, .90);
+  border-bottom-color: var(--line);
+}
+.stage { color: var(--bone-dim); }
+.stage:hover { color: var(--bone); background: rgba(36, 81, 60, .08); }
+.stage .dot { background: #B9BDB2; }
+.stage.done .dot { background: var(--sage); box-shadow: 0 0 7px rgba(36, 81, 60, .35); }
+.pipeline-arrow { color: #AEB3A7; }
+.run-id { color: var(--bone-dim); opacity: .85; }
+.eyebrow {
+  color: var(--sage);
+  border-color: rgba(36, 81, 60, .35);
+  background: rgba(36, 81, 60, .07);
+}
+.eyebrow::before { background: var(--sage); }
+h1, h2, .project-body h3, .skill-row, .cert-item .cert-name,
+.edu-entry .what, .connect-item .value, .cv-strip .label strong { color: var(--bone); }
+h1 .accent { color: var(--sage); text-decoration-color: rgba(180, 74, 43, .85); }
+.hero-sub, .project-body p, .cert-item .cert-issuer,
+.edu-entry .where, .connect-item .label, .cv-strip .label { color: var(--bone-dim); }
+.tag {
+  color: var(--bone-dim);
+  border-color: var(--line);
+  background: rgba(244, 242, 236, .82);
+}
+.btn-primary {
+  background: var(--sage);
+  color: #FFFFFF;
+  box-shadow: 0 10px 26px rgba(36, 81, 60, .20);
+}
+.btn-primary:hover { background: #1B4030; }
+.btn-ghost { border-color: #B9BDB2; color: var(--bone); background: rgba(244, 242, 236, .55); }
+.btn-ghost:hover { border-color: var(--sage); color: var(--sage); }
+section { border-top-color: var(--line); }
+.sec-tag {
+  color: var(--bone-dim);
+  border-color: var(--line);
+  background: rgba(244, 242, 236, .78);
+}
+.sec-tag.flag { color: var(--rust); border-color: rgba(180, 74, 43, .45); }
+.sec-note { color: var(--bone-dim); opacity: .85; }
+.skill-group, .project, .cert-item, .connect-item, .cv-strip {
+  background: linear-gradient(180deg, rgba(255, 255, 255, .38), rgba(255, 255, 255, 0)), var(--ink-2);
+  border-color: var(--line);
+  box-shadow: 0 1px 3px rgba(23, 33, 27, .05);
+}
+.skill-group h3, .project-meta .status, .project-links a,
+.cert-item .cert-year, .edu-entry .yr, .connect-item .arrow { color: var(--sage); }
+.skill-row { border-top-color: #D8DAD1; }
+.skill-row::before { background: var(--sage); }
+.project:hover, .connect-item:hover, .connect-item:focus-visible {
+  border-color: rgba(36, 81, 60, .48);
+  background: #FAF8F2;
+}
+.project-meta { color: var(--bone-dim); }
+.project-meta .status .dot { background: var(--sage); }
+.project-meta .stack span {
+  border-color: var(--line);
+  background: rgba(233, 231, 224, .78);
+  color: var(--bone-dim);
+}
+.project-links a:hover { border-color: var(--sage); }
+.edu-entry { border-top-color: #D8DAD1; }
+footer { border-top-color: var(--line); color: var(--bone-dim); opacity: .92; }
+:focus-visible { outline-color: var(--sage); }
+::selection { background: var(--sage); color: #FFFFFF; }
+@media print {
+  body { background: #fff; color: #111; }
+  .skill-group, .project, .cert-item, .connect-item, .cv-strip { background: #fff; border-color: #ccc; box-shadow: none; }
+}
