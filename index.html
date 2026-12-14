@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gihan — QA Engineer · Software Developer</title>
+  <meta name="description" content="Gihan portfolio — QA Engineering and Software Development student seeking internships.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- BOOT OVERLAY -->
+  <div id="boot" aria-hidden="true">
+    <div id="boot-log"></div>
+  </div>
+
+  <!-- PIPELINE NAV -->
+  <nav class="pipeline-bar" aria-label="Page sections">
+    <div class="pipeline-inner">
+      <div class="pipeline-stages" id="pipelineStages">
+        <a href="#skills"          class="stage" data-stage="0"><span class="dot"></span>SKILLS</a>
+        <span class="pipeline-arrow">→</span>
+        <a href="#projects"        class="stage" data-stage="1"><span class="dot"></span>PROJECTS</a>
+        <span class="pipeline-arrow">→</span>
+        <a href="#certifications"  class="stage" data-stage="2"><span class="dot"></span>CERTS</a>
+        <span class="pipeline-arrow">→</span>
+        <a href="#education"       class="stage" data-stage="3"><span class="dot"></span>EDUCATION</a>
+        <span class="pipeline-arrow">→</span>
+        <a href="#connect"         class="stage" data-stage="4"><span class="dot"></span>CONTACT</a>
+      </div>
+      <span class="run-id">run #0001 · status: <span style="color:var(--sage)">open to internships</span></span>
+    </div>
+  </nav>
+
+  <main class="wrap">
+
+    <!-- HERO -->
+    <section class="hero" style="border-top:none; padding-top:64px;">
+      <div class="eyebrow">whoami</div>
+      <h1>Gihan- <br>I break things <span class="accent">before users do.</span></h1>
+      <p class="hero-sub">
+        QA-focused software developer who writes tests first and ships software that actually works.
+        I find bugs, automate checks, and build clean tools currently looking for internship opportunities.
+      </p>
+      <div class="hero-tags">
+        <span class="tag">QA Engineering</span>
+        <span class="tag">Test Automation</span>
+        <span class="tag">Software Development</span>
+        <span class="tag">Open to Internships</span>
+      </div>
+      <div class="hero-actions">
+        <a href="#connect" class="btn btn-primary">Connect →</a>
+        <a href="#cv"      class="btn btn-ghost">View CV</a>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="sec-head">
+        <span class="sec-tag flag">01 / SKILLS</span>
+        <h2>Skills</h2>
+        <span class="sec-note">stack.assert(true)</span>
+      </div>
+      <div class="skill-groups">
+
+        <div class="skill-group">
+          <h3>QA &amp; Testing</h3>
+          <div class="skill-row"><span>Selenium WebDriver</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Playwright / Cypress</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Pytest / JUnit / TestNG</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>API Testing (Postman, REST Assured)</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Test case design &amp; bug reporting</span><span class="check">✓</span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Software Dev</h3>
+          <div class="skill-row"><span>Python</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Java</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>JavaScript / HTML / CSS</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Git &amp; GitHub</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>REST APIs &amp; JSON</span><span class="check">✓</span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3>CI / DevOps</h3>
+          <div class="skill-row"><span>GitHub Actions</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Docker (basics)</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>CI pipeline integration</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>JIRA / bug tracking tools</span><span class="check">✓</span></div>
+        </div>
+
+        <div class="skill-group">
+          <h3>Methodologies</h3>
+          <div class="skill-row"><span>Agile / Scrum</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>SDLC &amp; STLC</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Black-box &amp; white-box testing</span><span class="check">✓</span></div>
+          <div class="skill-row"><span>Regression &amp; smoke testing</span><span class="check">✓</span></div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="sec-head">
+        <span class="sec-tag flag">02 / PROJECTS</span>
+        <h2>Projects</h2>
+        <span class="sec-note">tests.run()</span>
+      </div>
+      <div class="projects">
+
+        <article class="project">
+          <div class="project-meta">
+            <div class="status"><span class="dot"></span>completed</div>
+            <div class="stack"><span>Python</span><span>Selenium</span><span>Pytest</span></div>
+          </div>
+          <div class="project-body">
+            <h3>E-Commerce UI Test Suite</h3>
+            <p>End-to-end automated test suite covering login, product search, cart, and checkout flows. Caught 12 regressions before release using data-driven Pytest parameterization.</p>
+            <div class="project-links"><a href="#">Source →</a></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <div class="status"><span class="dot"></span>completed</div>
+            <div class="stack"><span>JavaScript</span><span>Playwright</span><span>GitHub Actions</span></div>
+          </div>
+          <div class="project-body">
+            <h3>CI-Integrated Playwright Tests</h3>
+            <p>Playwright suite wired into GitHub Actions so every pull request triggers cross-browser smoke tests automatically. Eliminated full manual regression reruns on every PR.</p>
+            <div class="project-links"><a href="#">Source →</a></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <div class="status"><span class="dot"></span>completed</div>
+            <div class="stack"><span>Python</span><span>Postman</span><span>REST API</span></div>
+          </div>
+          <div class="project-body">
+            <h3>REST API Test Framework</h3>
+            <p>Python-based API testing framework with Pytest and Requests that validates status codes, response schemas, and edge cases. Paired with Postman collections for exploratory sessions.</p>
+            <div class="project-links"><a href="#">Source →</a></div>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <div class="status"><span class="dot"></span>completed</div>
+            <div class="stack"><span>Java</span><span>Selenium</span><span>TestNG</span></div>
+          </div>
+          <div class="project-body">
+            <h3>Student Portal Automation</h3>
+            <p>Java + Selenium + TestNG suite for a university portal covering enrollment, grades, and timetable features. Page Object Model kept 40+ test cases clean and maintainable.</p>
+            <div class="project-links"><a href="#">Source →</a></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section id="certifications">
+      <div class="sec-head">
+        <span class="sec-tag flag">03 / CERTIFICATIONS</span>
+        <h2>Certifications</h2>
+        <span class="sec-note">credentials.verify()</span>
+      </div>
+      <div class="cert-list">
+
+        <div class="cert-item">
+          <div class="cert-info">
+            <div class="cert-name">ISTQB Foundation Level (CTFL)</div>
+            <div class="cert-issuer">International Software Testing Qualifications Board</div>
+          </div>
+          <span class="cert-year">2025</span>
+        </div>
+
+        <div class="cert-item">
+          <div class="cert-info">
+            <div class="cert-name">Selenium WebDriver with Python</div>
+            <div class="cert-issuer">Udemy / Rahul Shetty Academy</div>
+          </div>
+          <span class="cert-year">2024</span>
+        </div>
+
+        <div class="cert-item">
+          <div class="cert-info">
+            <div class="cert-name">Postman API Fundamentals Student Expert</div>
+            <div class="cert-issuer">Postman</div>
+          </div>
+          <span class="cert-year">2024</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education">
+      <div class="sec-head">
+        <span class="sec-tag flag">04 / EDUCATION</span>
+        <h2>Education</h2>
+        <span class="sec-note">assertions.passed</span>
+      </div>
+      <div class="edu-log">
+        <div class="edu-entry">
+          <div class="yr">2024–27</div>
+          <div>
+            <div class="what">B.Sc. (Hons) Computer Science</div>
+            <div class="where">SLIIT City Uni (SCU) · relevant coursework: Software Testing, OOP, Databases, Web Dev</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CV -->
+    <section id="cv">
+      <div class="sec-head">
+        <span class="sec-tag flag">05 / ARTIFACT</span>
+        <h2>CV</h2>
+      </div>
+      <div class="cv-strip">
+        <div class="label">
+          <strong>Full Resume, PDF</strong>
+          QA Engineering &amp; Software Development · actively seeking internships
+        </div>
+        <a href="cv.pdf" class="btn btn-primary" download>Download CV →</a>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="connect">
+      <div class="sec-head">
+        <span class="sec-tag flag">06 / CONTACT</span>
+        <h2>Connect</h2>
+        <span class="sec-note">internship.apply()</span>
+      </div>
+      <div class="connect-grid">
+
+        <a href="mailto:prabhashwaragihan@gmail.com" class="connect-item" id="contact-email">
+          <div><div class="label">EMAIL</div><div class="value">prabhashwaragihan@gmail.com</div></div>
+          <span class="arrow">→</span>
+        </a>
+
+        <a href="https://github.com/zeexz" class="connect-item" id="contact-github" target="_blank" rel="noopener">
+          <div><div class="label">GITHUB</div><div class="value">github.com/zeexz</div></div>
+          <span class="arrow">→</span>
+        </a>
+
+        <a href="https://www.linkedin.com/in/gihanhemachandra/" class="connect-item" id="contact-linkedin" target="_blank" rel="noopener">
+          <div><div class="label">LINKEDIN</div><div class="value">in/gihanhemachandra</div></div>
+          <span class="arrow">→</span>
+        </a>
+
+        <a href="https://x.com/gihan_hema" class="connect-item" id="contact-twitter" target="_blank" rel="noopener">
+          <div><div class="label">X / TWITTER</div><div class="value">@gihan_hema</div></div>
+          <span class="arrow">→</span>
+        </a>
+
+      </div>
+    </section>
+
+    <footer>
+      <span>© 2024 Gihan</span>
+      <span>build passing · zero dependencies · &lt;30kb</span>
+    </footer>
+
+  </main>
+
+  <!-- Scripts -->
+  <script src="main.js"></script>
+
+</body>
+</html>
