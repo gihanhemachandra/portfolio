@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gihanhemachandra.github.io/portfolio/sitemap.xml
